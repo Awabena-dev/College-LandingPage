@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+
+
+
+
+:root {
+  --color-praimary: #DF4F3A;
+
+
+  /* size */
+  --text-heading: 50px;
+  --text-p: 23px;
+  --text-btn: 24px;
+}
+
+
+@theme {
+  /* --colors */
+  --color-text-basic: #ffffff;
+  --color-praimary: #DF4F3A;
+
+
+  /* text sizes */
+  --text-navlink: 18px;
+  --text-navlinkmo: 24px;
+
+  --text-heading: var(--text-heading);
+  --text-p: var(--text-p);
+  --text-btn: var(--text-btn);
+}
+
+
+
+
+.custom-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.navlink {
+  position: relative;
+  padding: 5px 0;
+}
+
+.navlink::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: var(--color-praimary);
+  opacity: 100%;
+  transition: all ease-in-out 0.3s;
+}
+
+.navlink:hover::before {
+  width: 100%;
+}
+
+
+@media (max-width: 1200px) {
+  .custom-container {
+    padding: 0 1rem;
+  }
+}
+
+@media (max-width: 800px) {
+  :root {
+    --text-heading: 38px;
+    --text-p: 16px;
+    --text-btn: 18px;
+  }
+}

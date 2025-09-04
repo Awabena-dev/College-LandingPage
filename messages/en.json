@@ -1,0 +1,60 @@
+{
+  "about": {
+    "h1": "Our Approach",
+    "h2": "Announcements",
+    "h3": "Learing",
+    "h4": "Events",
+    "h5": "About",
+    "p1": "I’m a paragraph Click her to\nadd your own text and edit me,\nLet your users get to know you.",
+    "p2": "Stay updated with the latest news, events, and important notices from our college. Check here regularly for upcoming activities, deadlines, and opportunities\n",
+    "p3": "\nOur college is dedicated to providing quality education, supporting student growth, and preparing future leaders through knowledge, skills, and innovation.\n",
+    "p4": "Discover exciting events, workshops, and activities happening on campus. Join us to learn, connect, and create unforgettable experiences.",
+    "p5": "We are committed to excellence in education, fostering a supportive community, and empowering students to achieve their full potential.",
+    "readmore": "read more"
+  },
+  "footer": {
+    "btn": "Contact",
+    "rights": "all rights reversed"
+  },
+  "header": {
+    "btn": "Enroll Now",
+    "heading": "\nBuilding a Centre of excellence \nin Legal Education",
+    "subheading": "Programmes Approved by Bar Council of Your Country"
+  },
+  "last": {
+    "h1": "Career Oppurtunities",
+    "p": "Our college is dedicated to helping students and graduates explore a wide range of career opportunities. We provide guidance, resources, and training to prepare you for the professional world. From internships to job placements, workshops, and networking events, we aim to empower you with the skills, knowledge, and confidence needed to succeed in your chosen field. Join us to take the next step toward a fulfilling and rewarding career."
+  },
+  "list": {
+    "1": "Curriculum designed in consultation with eminent Academicians \nand High Court Judges (Rtd.)",
+    "2": "Approval of Curriculum by BoS and Academic Council.",
+    "3": "Honors degree program with academic rigour",
+    "4": "Court Craft as a course for Clinical Legal Education. MOOT court practice",
+    "5": "20 Elective papers of Contemporary relevance ",
+    "6": "Highly Qualified Staff - 10 Phd. Holders",
+    "7": "Court / Chamber Visits",
+    "8": "Right balance of Theory & Practice",
+    "9": "Mandatory Internship in every semester",
+    "10": "Special courses to enhance communication skill"
+  },
+  "navbar": {
+    "link1": "Home",
+    "link2": "Programmes",
+    "link3": "Faculty ",
+    "link4": "Infrastructure",
+    "link5": "Events",
+    "link6": "Placement",
+    "link7": "Contact"
+  },
+  "Testimonials": {
+    "h1": "Testimonials",
+    "name1": "John Smith – Computer Science Student",
+    "name2": "Sara Ahmed – Business Administration Student",
+    "name3": "Ali Hassan – Engineering Graduate",
+    "name4": "Lina Mohamed – Arts Student",
+    "say1": "Studying at this college has been life-changing. The professors are supportive, the facilities are excellent, and I feel fully prepared for my future career.",
+    "say2": "The college environment is inspiring and motivating. I’ve gained practical skills and confidence through workshops and real-world projects.",
+    "say3": "Thanks to the career guidance and internship opportunities, I landed my dream job right after graduation. I highly recommend this college.",
+    "say4": "The creative community here encourages innovation and collaboration. I’ve grown not only academically but personally as well."
+  }
+}
